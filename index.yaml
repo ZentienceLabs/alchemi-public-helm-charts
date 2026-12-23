@@ -8,6 +8,38 @@ entries:
       catalog.cattle.io/release-name: alchemistudio-operator
     apiVersion: v2
     appVersion: 1.4.0
+    created: "2026-12-23T22:56:47.4307301+05:30"
+    dependencies:
+    - alias: activation
+      name: alchemi-activation
+      repository: ""
+      version: 0.2.0
+    description: The AlchemiStudio operator (cluster-wide CRDs + one controller).
+      Install it ONCE per cluster, before any alchemistudio-platform instance. Includes
+      the activation step (registry pull secret and license) for SUSE Rancher / AI
+      Factory.
+    digest: 5007f1f2a9200dc979590f2687b590c0a5ed23f1f350426b536122eb0982c0ef
+    home: https://alchemistudio.ai
+    icon: https://alchemistudio.ai/favicon.ico
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - email: support@alchemistudio.ai
+      name: AlchemiStudio
+      url: https://alchemistudio.ai
+    name: alchemistudio-operator
+    sources:
+    - https://alchemistudio.ai
+    type: application
+    urls:
+    - https://zentiencelabs.github.io/alchemi-public-helm-charts/alchemistudio-operator-1.4.1.tgz
+    version: 1.4.1
+  - annotations:
+      catalog.cattle.io/display-name: AlchemiStudio Operator
+      catalog.cattle.io/kube-version: '>=1.27.0-0'
+      catalog.cattle.io/namespace: alchemistudio-operator
+      catalog.cattle.io/release-name: alchemistudio-operator
+    apiVersion: v2
+    appVersion: 1.4.0
     created: "2026-12-23T22:42:03.448938014+05:30"
     dependencies:
     - alias: activation
@@ -1273,4 +1305,4 @@ entries:
     urls:
     - https://zentiencelabs.github.io/alchemi-public-helm-charts/alchemistudio-platform-1.0.3.tgz
     version: 1.0.3
-generated: "2026-12-23T22:42:03.444797963+05:30"
+generated: "2026-12-23T22:56:47.426308466+05:30"
