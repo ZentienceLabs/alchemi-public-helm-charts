@@ -8,7 +8,7 @@ entries:
       catalog.cattle.io/release-name: alchemistudio-operator
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-24T08:25:33.919483508+05:30"
+    created: "2026-12-24T10:11:43.061765628+05:30"
     dependencies:
     - alias: activation
       name: alchemi-activation
@@ -40,7 +40,7 @@ entries:
       catalog.cattle.io/release-name: alchemistudio-platform
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-24T08:25:33.936218595+05:30"
+    created: "2026-12-24T10:11:43.077816022+05:30"
     dependencies:
     - condition: keycloak.enabled
       name: alchemi-keycloak
@@ -58,7 +58,7 @@ entries:
       single-component AI Factory Blueprint. One domain input fans out to the nginx
       edge routes, Keycloak hostnames, and redirect URIs. REQUIRES the alchemistudio-operator
       chart.'
-    digest: 80c182ab9427b115496b7b913864392c8d608bf73587b83270e285b10d4b7b8b
+    digest: a9093a1921a35e3726db31ba15a2f6baa968e109b45a8c6bc9491f144c94fbba
     home: https://alchemistudio.ai
     icon: https://alchemistudio.ai/favicon.ico
     kubeVersion: '>=1.27.0-0'
@@ -71,6 +71,6 @@ entries:
     - https://alchemistudio.ai
     type: application
     urls:
-    - https://zentiencelabs.github.io/alchemi-public-helm-charts/ai-factory/alchemistudio-platform-2.4.0.tgz
-    version: 2.4.0
-generated: "2026-12-24T08:25:33.916127536+05:30"
+    - https://zentiencelabs.github.io/alchemi-public-helm-charts/ai-factory/alchemistudio-platform-2.4.1.tgz
+    version: 2.4.1
+generated: "2026-12-24T10:11:43.056743448+05:30"
