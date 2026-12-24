@@ -1,0 +1,76 @@
+apiVersion: v1
+entries:
+  alchemistudio-operator:
+  - annotations:
+      catalog.cattle.io/display-name: AlchemiStudio Operator
+      catalog.cattle.io/kube-version: '>=1.27.0-0'
+      catalog.cattle.io/namespace: alchemistudio-operator
+      catalog.cattle.io/release-name: alchemistudio-operator
+    apiVersion: v2
+    appVersion: 1.4.0
+    created: "2026-12-24T08:25:33.919483508+05:30"
+    dependencies:
+    - alias: activation
+      name: alchemi-activation
+      repository: ""
+      version: 0.2.0
+    description: The AlchemiStudio operator (cluster-wide CRDs + one controller).
+      Install it ONCE per cluster, before any alchemistudio-platform instance. Includes
+      the activation step (registry pull secret and license) for SUSE Rancher / AI
+      Factory.
+    digest: 5007f1f2a9200dc979590f2687b590c0a5ed23f1f350426b536122eb0982c0ef
+    home: https://alchemistudio.ai
+    icon: https://alchemistudio.ai/favicon.ico
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - email: support@alchemistudio.ai
+      name: AlchemiStudio
+      url: https://alchemistudio.ai
+    name: alchemistudio-operator
+    sources:
+    - https://alchemistudio.ai
+    type: application
+    urls:
+    - https://zentiencelabs.github.io/alchemi-public-helm-charts/ai-factory/alchemistudio-operator-1.4.1.tgz
+    version: 1.4.1
+  alchemistudio-platform:
+  - annotations:
+      catalog.cattle.io/display-name: AlchemiStudio Platform
+      catalog.cattle.io/kube-version: '>=1.27.0-0'
+      catalog.cattle.io/release-name: alchemistudio-platform
+    apiVersion: v2
+    appVersion: 1.4.0
+    created: "2026-12-24T08:25:33.936218595+05:30"
+    dependencies:
+    - condition: keycloak.enabled
+      name: alchemi-keycloak
+      repository: oci://alchemiacr.azurecr.io/helm
+      version: 1.0.5
+    - condition: eso.enabled
+      name: external-secrets
+      repository: https://charts.external-secrets.io
+      version: 0.10.3
+    description: 'Alchemi AI platform (web, ai, compute, workers, guardrails, auth)
+      for SUSE Rancher / AI Factory. One Platform resource per instance namespace:
+      the alchemistudio-operator chart (installed once per cluster) renders the app
+      tier; this chart adds the data tier, gateway, Keycloak and the secrets tier.
+      Install as a Rancher App (guided form via questions.yaml) or reference as a
+      single-component AI Factory Blueprint. One domain input fans out to the nginx
+      edge routes, Keycloak hostnames, and redirect URIs. REQUIRES the alchemistudio-operator
+      chart.'
+    digest: 80c182ab9427b115496b7b913864392c8d608bf73587b83270e285b10d4b7b8b
+    home: https://alchemistudio.ai
+    icon: https://alchemistudio.ai/favicon.ico
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - email: support@alchemistudio.ai
+      name: AlchemiStudio
+      url: https://alchemistudio.ai
+    name: alchemistudio-platform
+    sources:
+    - https://alchemistudio.ai
+    type: application
+    urls:
+    - https://zentiencelabs.github.io/alchemi-public-helm-charts/ai-factory/alchemistudio-platform-2.4.0.tgz
+    version: 2.4.0
+generated: "2026-12-24T08:25:33.916127536+05:30"
